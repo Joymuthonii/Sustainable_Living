@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainable Living Hub - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f8f5ff 0%, #fce4ec 100%);
+            color: #4a148c;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+        .navbar {
+            background: linear-gradient(90deg, #9c27b0, #ba68c8);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .hero {
+            background: linear-gradient(135deg, #e91e63, #f06292);
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            border-radius: 0 0 50px 50px;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
+        }
+        .hero h1 { font-size: 3rem; font-weight: bold; }
+        .hero p { font-size: 1.2rem; }
+        .card {
+            border: none;
+            border-radius: 15px;
+            background: linear-gradient(135deg, #f3e5f5, #fce4ec);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+        }
+        .btn-primary {
+            background: linear-gradient(90deg, #e91e63, #f06292);
+            border: none;
+            border-radius: 25px;
+            padding: 10px 20px;
+            transition: background 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(90deg, #c2185b, #e91e63);
+        }
+        .testimonial {
+            font-style: italic;
+            color: #7b1fa2;
+            background: rgba(255,255,255,0.8);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: linear-gradient(90deg, #9c27b0, #ba68c8);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        .icon { color: #e91e63; font-size: 2rem; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-leaf-fill"></i> Sustainable Living Hub</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <i class="bi bi-tree-fill icon"></i>
+            <h1>Embrace Sustainability</h1>
+            <p class="lead">Small changes for a big impact on our planet. Discover tips, recipes, and stories to live greener.</p>
+                    </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Featured Articles</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="plastic recycling.jpg" class="card-img-top rounded-top" alt="Reduce Plastic">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-recycle"></i>  10 Ways to Reduce Plastic Waste</h5>
+                            <p class="card-text">From reusable bags to avoiding single-use items, discover practical steps to cut down on plastic pollution. Includes real-life examples and ocean impact stats.</p>
+                            <a href="https://www.greenpeace.org/africa/en/blog/53885/10-ways-to-reduce-plastic-pollution/" class="btn btn-primary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="Vegetarian.jpg" class="card-img-top rounded-top" alt="Vegan Recipes">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-cup-straw"></i> Vegan Recipes for Beginners</h5>
+                            <p class="card-text">Easy, nutritious plant-based meals that are budget-friendly and environmentally conscious. Step-by-step guides with nutritional info.</p>
+                            <a href="https://www.veganricha.com/65-easy-vegan-recipes-for-beginners/" class="btn btn-primary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="solar_energy.jpg" class="card-img-top rounded-top" alt="Solar Power">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="bi bi-sun"></i> Switching to Solar Energy</h5>
+                            <p class="card-text">A guide to installing solar panels, benefits for your home, and government fundings. Learn about costs, savings, and environmental impact.</p>
+                            <a href="https://earthwiseenergy.com/switching-to-solar-step-by-step-guide/" class="btn btn-primary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Explore Categories</h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-lightbulb icon"></i>
+                            <h5 class="fw-bold">Eco-Tips</h5>
+                            <p>Daily habits to live sustainably, with tips for beginners and advanced eco-warriors.</p>
+                            <a href="https://www.earthava.com/guide-to-sustainable-living/" class="btn btn-primary">Browse</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-egg-fried icon"></i>
+                            <h5 class="fw-bold">Recipes</h5>
+                            <p>Plant-based and low-waste cooking ideas, including seasonal ingredients.</p>
+                            <a href="https://balancedkitchen.com/2024/07/sustainable-recipes/" class="btn btn-primary">Browse</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-star icon"></i>
+                            <h5 class="fw-bold">Reviews</h5>
+                            <p>Honest takes on green products, from gadgets to clothing brands.</p>
+                            <a href="https://goodonyou.eco/" class="btn btn-primary">Browse</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-people icon"></i>
+                            <h5 class="fw-bold">Community</h5>
+                            <p>Stories and discussions from readers sharing their sustainable journeys.</p>
+                            <a href="https://econest-transformations.museglove.com/articles/sustainable-living-diy-projects-readers/" class="btn btn-primary">Browse</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Joy Muthoni.😊</p>
+            <p class="mb-0">Featured Articles Section</p>
+            <p class="mb-0"><a href="https://www.greenpeace.org/africa/en/" target="_blank">Greenpeace Africa </a> 
+                |  <a href="https://www.veganricha.com/" target="_blank">Vegan Richa </a> 
+                |  <a href="https://earthwiseenergy.com/#:~:text=Earthwise%20Energy%20is%20a%20leading%20solar%20company%20in,ensuring%20the%20best%20experience%20for%20our%20residential%20customers." target="_blank">Earthwise Energy </a> 
+                |  <a href="https://www.earthava.com/" target="_blank">Earth Ava </a> 
+                |  <a href="https://balancedkitchen.com/" target="_blank">Balanced Kitchen </a>
+                |  <a href="https://goodonyou.eco/" target="_blank">Good On You </a>
+                |  <a href="https://myeconests.com/" target="_blank">Econest Transformations (Muse Glove) </a>
+                🌎</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
